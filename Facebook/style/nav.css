@@ -1,0 +1,60 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    border: none;
+}
+
+.protest-riot-regular {
+  font-family: "Protest Riot", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header
+{
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    justify-content: center;
+    padding: 10px;
+    height: 80px;;
+}
+.facebook
+{
+    display: flex;
+ font-family: sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  font-size: 0.6cm;
+  align-items: center;
+  color: rgb(59, 117, 233);
+  margin-left: 10px;
+  flex: 2;
+}
+.logo
+{
+    
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    align-items: center;
+}
+
+.search img ,.messenger img,.add-box img
+{
+  width: 20px;
+  height: 20px;
+}
+nav{
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+}
+nav img{
+  height: 20px;
+  width: 20px;
+}
+hr{
+  height: 2px;
+}
